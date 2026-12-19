@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="16" fill="#F8FAFC" />
+  <line x1="128" y1="74" x2="128" y2="372" stroke="#CBD5E1" stroke-width="2" />
+  <line x1="234" y1="74" x2="234" y2="372" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="6 6" />
+  <line x1="340" y1="74" x2="340" y2="372" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="6 6" />
+  <line x1="446" y1="74" x2="446" y2="372" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="6 6" />
+  <line x1="128" y1="372" x2="544" y2="372" stroke="#CBD5E1" stroke-width="2" />
+  <rect x="54" y="102" width="56" height="14" rx="4" fill="#CBD5E1" />
+  <rect x="54" y="164" width="56" height="14" rx="4" fill="#CBD5E1" />
+  <rect x="54" y="226" width="56" height="14" rx="4" fill="#CBD5E1" />
+  <rect x="54" y="288" width="56" height="14" rx="4" fill="#CBD5E1" />
+  <rect x="148" y="92" width="166" height="34" rx="8" fill="#5B8FF9" />
+  <rect x="226" y="154" width="204" height="34" rx="8" fill="#5AD8A6" />
+  <rect x="304" y="216" width="148" height="34" rx="8" fill="#F6BD16" />
+  <rect x="366" y="278" width="154" height="34" rx="8" fill="#6DC8EC" />
+</svg>

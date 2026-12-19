@@ -1,0 +1,67 @@
+{
+  "protocol": 1,
+  "id": "combo",
+  "name": "双轴组合图",
+  "version": "1.0.0",
+  "description": "在同一画布组合左轴柱状与右轴折线，对比不同量纲指标",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值至少 2 个，分组 1-2 个",
+  "reserveEmptyBottom": true,
+  "mergeable": false,
+  "echartsModules": [
+    "BarChart",
+    "LineChart",
+    "TitleComponent",
+    "TooltipComponent",
+    "LegendComponent",
+    "MarkLineComponent",
+    "GridComponent",
+    "DataZoomComponent",
+    "GraphicComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showPoint",
+      "label": "是否画圆点",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "smooth",
+      "label": "折线是否平滑",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "horizontalBar",
+      "label": "横向拖动条",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "stackBar",
+      "label": "柱状图堆叠",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "measureRoleSplit",
+      "label": "度量图形分配",
+      "tooltip": "柱状与折线至少各保留一个度量",
+      "type": "measure-role-split",
+      "primaryKey": "barMeasures",
+      "secondaryKey": "lineMeasures",
+      "primaryLabel": "柱状",
+      "secondaryLabel": "折线"
+    }
+  ]
+}

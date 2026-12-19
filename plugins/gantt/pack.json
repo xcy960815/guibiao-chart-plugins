@@ -1,0 +1,39 @@
+{
+  "protocol": 1,
+  "id": "gantt",
+  "name": "甘特图",
+  "version": "1.0.0",
+  "description": "在时间轴或数值轴上绘制任务排期区间条形，支持阶段分组着色",
+  "author": "xcy960815",
+  "thumb": "thumb.svg",
+  "pickerVisible": true,
+  "aiFieldHint": "1-2 个分组与 2 个值表示开始/结束，或 3 个分组表示任务/开始/结束与 1-2 个值",
+  "reserveEmptyBottom": true,
+  "mergeable": false,
+  "echartsModules": [
+    "CustomChart",
+    "DataZoomComponent",
+    "GraphicComponent",
+    "GridComponent",
+    "TitleComponent",
+    "TooltipComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示任务条标签",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "barHeightRatio",
+      "label": "条形高度比例",
+      "type": "slider",
+      "min": 0.2,
+      "max": 0.9,
+      "step": 0.1,
+      "defaultValue": 0.6
+    }
+  ]
+}

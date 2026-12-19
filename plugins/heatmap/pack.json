@@ -1,0 +1,31 @@
+{
+  "protocol": 1,
+  "id": "heatmap",
+  "name": "热力图",
+  "version": "1.0.0",
+  "description": "以二维矩阵色阶深浅展示两个分组交叉处的指标强度",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值 1 个，分组 2 个",
+  "reserveEmptyBottom": true,
+  "mergeable": false,
+  "echartsModules": [
+    "HeatmapChart",
+    "GraphicComponent",
+    "GridComponent",
+    "MarkLineComponent",
+    "TitleComponent",
+    "TooltipComponent",
+    "VisualMapComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": false
+    }
+  ]
+}

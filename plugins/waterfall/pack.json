@@ -1,0 +1,37 @@
+{
+  "protocol": 1,
+  "id": "waterfall",
+  "name": "瀑布图",
+  "version": "1.0.0",
+  "description": "展示单一指标经过各个分类正负增减后的累计演变过程与合计",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值 1 个，分组 1 个",
+  "reserveEmptyBottom": true,
+  "mergeable": false,
+  "echartsModules": [
+    "BarChart",
+    "GraphicComponent",
+    "GridComponent",
+    "LegendComponent",
+    "MarkLineComponent",
+    "TitleComponent",
+    "TooltipComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "showTotal",
+      "label": "显示合计",
+      "type": "switch",
+      "defaultValue": true
+    }
+  ]
+}

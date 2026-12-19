@@ -1,0 +1,57 @@
+{
+  "protocol": 1,
+  "id": "map",
+  "name": "地图",
+  "version": "1.0.0",
+  "description": "按中国省级行政区规范化汇总指标并以区域色阶地图展示地域分布",
+  "author": "xcy960815",
+  "thumb": "thumb.svg",
+  "pickerVisible": true,
+  "aiFieldHint": "值 1 个，地区分组 1 个",
+  "reserveEmptyBottom": false,
+  "mergeable": false,
+  "echartsModules": [
+    "MapChart",
+    "GraphicComponent",
+    "TitleComponent",
+    "TooltipComponent",
+    "VisualMapComponent"
+  ],
+  "geoMaps": [
+    "china"
+  ],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示省份标签",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "roam",
+      "label": "允许缩放与拖拽",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "visualMapColor",
+      "label": "色阶主题",
+      "type": "select",
+      "defaultValue": "blue",
+      "options": [
+        {
+          "label": "蓝色渐进",
+          "value": "blue"
+        },
+        {
+          "label": "绿色渐进",
+          "value": "green"
+        },
+        {
+          "label": "暖色渐进",
+          "value": "warm"
+        }
+      ]
+    }
+  ]
+}

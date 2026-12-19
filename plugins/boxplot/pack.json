@@ -1,0 +1,32 @@
+{
+  "protocol": 1,
+  "id": "boxplot",
+  "name": "箱线图",
+  "version": "1.0.0",
+  "description": "按主分组统计各子组聚合指标的四分位分布、中位数与离群异常点",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值 1 个，分组至少 2 个",
+  "reserveEmptyBottom": true,
+  "mergeable": false,
+  "echartsModules": [
+    "BoxplotChart",
+    "ScatterChart",
+    "GraphicComponent",
+    "GridComponent",
+    "LegendComponent",
+    "MarkLineComponent",
+    "TitleComponent",
+    "TooltipComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showOutliers",
+      "label": "显示异常值",
+      "type": "switch",
+      "defaultValue": true
+    }
+  ]
+}

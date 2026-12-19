@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="16" fill="#F8FAFC" />
+  <path
+    d="M116 142L190 108L278 124L352 92L456 76L502 126L468 184L424 218L448 274L394 338L318 352L242 326L158 346L108 286L134 216L96 184Z"
+    fill="#E0F2FE"
+    stroke="#94A3B8"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M190 108L278 124L266 206L182 214L134 216L116 142Z"
+    fill="#BAE6FD"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M278 124L352 92L384 186L298 214L266 206Z"
+    fill="#38BDF8"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M352 92L456 76L502 126L468 184L384 186Z"
+    fill="#0284C7"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M298 214L384 186L424 218L448 274L394 338L316 286Z"
+    fill="#0EA5E9"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M182 214L266 206L298 214L316 286L242 326L158 346L108 286L134 216Z"
+    fill="#7DD3FC"
+    stroke="#FFFFFF"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <rect x="466" y="294" width="18" height="44" rx="5" fill="#0284C7" />
+  <rect x="44" y="316" width="18" height="84" rx="4" fill="#E0F2FE" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="44" y="316" width="18" height="42" rx="4" fill="#38BDF8" />
+  <rect x="44" y="316" width="18" height="20" rx="4" fill="#0284C7" />
+</svg>

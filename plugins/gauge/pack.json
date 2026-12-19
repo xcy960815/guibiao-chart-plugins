@@ -1,0 +1,50 @@
+{
+  "protocol": 1,
+  "id": "gauge",
+  "name": "仪表盘",
+  "version": "1.0.0",
+  "description": "以表盘指针直观展示单个核心指标当前水位与目标刻度区间",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值 1 个，无分组",
+  "reserveEmptyBottom": false,
+  "mergeable": false,
+  "echartsModules": [
+    "GaugeChart",
+    "GraphicComponent",
+    "TitleComponent",
+    "TooltipComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "autoMax",
+      "label": "自动上限",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "min",
+      "label": "最小值",
+      "type": "number",
+      "defaultValue": 0
+    },
+    {
+      "key": "max",
+      "label": "最大值",
+      "type": "number",
+      "defaultValue": 100,
+      "disabledWhen": {
+        "key": "autoMax",
+        "equals": true
+      }
+    }
+  ]
+}

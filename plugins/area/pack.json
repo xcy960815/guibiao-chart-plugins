@@ -1,0 +1,88 @@
+{
+  "protocol": 1,
+  "id": "area",
+  "name": "面积图",
+  "version": "1.0.0",
+  "description": "使用折线与区域渐变填充表现趋势与总体体量变化",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值至少 1 个，分组 1-2 个",
+  "reserveEmptyBottom": true,
+  "mergeable": true,
+  "echartsModules": [
+    "LineChart",
+    "TitleComponent",
+    "TooltipComponent",
+    "LegendComponent",
+    "MarkLineComponent",
+    "GridComponent",
+    "DataZoomComponent",
+    "GraphicComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showPoint",
+      "label": "是否画圆点",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "smooth",
+      "label": "是否平滑展示",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "opacity",
+      "label": "填充透明度",
+      "type": "slider",
+      "min": 0.05,
+      "max": 1,
+      "step": 0.05,
+      "defaultValue": 0.3
+    },
+    {
+      "key": "horizontalBar",
+      "label": "横向拖动条",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "fillDateType",
+      "label": "日期补全",
+      "type": "select",
+      "defaultValue": "ignore",
+      "options": [
+        {
+          "label": "忽略",
+          "value": "ignore"
+        },
+        {
+          "label": "自然过渡",
+          "value": "linear"
+        },
+        {
+          "label": "中断",
+          "value": "break"
+        },
+        {
+          "label": "补零",
+          "value": "zero"
+        }
+      ]
+    },
+    {
+      "key": "yAxisRange",
+      "label": "Y 轴区间",
+      "type": "axis-range"
+    }
+  ]
+}

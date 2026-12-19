@@ -1,0 +1,68 @@
+{
+  "protocol": 1,
+  "id": "stacked",
+  "name": "堆叠图",
+  "version": "1.0.0",
+  "description": "支持堆叠柱状与堆叠面积两种形态，展示总量及各分项占比结构",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值至少 1 个，分组 1-2 个",
+  "reserveEmptyBottom": true,
+  "mergeable": true,
+  "echartsModules": [
+    "BarChart",
+    "LineChart",
+    "TitleComponent",
+    "TooltipComponent",
+    "LegendComponent",
+    "MarkLineComponent",
+    "GridComponent",
+    "DataZoomComponent",
+    "GraphicComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "displayMode",
+      "label": "展示方式",
+      "type": "select",
+      "defaultValue": "stackBar",
+      "options": [
+        {
+          "label": "堆叠柱状图",
+          "value": "stackBar"
+        },
+        {
+          "label": "堆叠面积图",
+          "value": "stackArea"
+        }
+      ]
+    },
+    {
+      "key": "showPercentage",
+      "label": "是否百分比显示",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "smooth",
+      "label": "平滑曲线",
+      "tooltip": "堆叠面积图生效",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "horizontalBar",
+      "label": "横向拖动条",
+      "type": "switch",
+      "defaultValue": false
+    }
+  ]
+}

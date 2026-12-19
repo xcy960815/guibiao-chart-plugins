@@ -1,0 +1,28 @@
+{
+  "protocol": 1,
+  "id": "treemap",
+  "name": "矩形树图",
+  "version": "1.0.0",
+  "description": "以嵌套矩形面积直观展示多级分类的层次构成与权重",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值 1 个，分组至少 1 个",
+  "reserveEmptyBottom": false,
+  "mergeable": false,
+  "echartsModules": [
+    "TreemapChart",
+    "GraphicComponent",
+    "TitleComponent",
+    "TooltipComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": true
+    }
+  ]
+}

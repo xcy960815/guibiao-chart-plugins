@@ -1,0 +1,75 @@
+{
+  "protocol": 1,
+  "id": "funnel",
+  "name": "漏斗图",
+  "version": "1.0.0",
+  "description": "按阶段展示单指标转化递减与各环节占比",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值 1 个，分组 1 个",
+  "reserveEmptyBottom": false,
+  "mergeable": false,
+  "echartsModules": [
+    "FunnelChart",
+    "TitleComponent",
+    "TooltipComponent",
+    "LegendComponent",
+    "GraphicComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "showPercentage",
+      "label": "显示百分比",
+      "type": "switch",
+      "defaultValue": true
+    },
+    {
+      "key": "sort",
+      "label": "排列方式",
+      "type": "select",
+      "defaultValue": "descending",
+      "options": [
+        {
+          "label": "降序（从大到小）",
+          "value": "descending"
+        },
+        {
+          "label": "升序（从小到大）",
+          "value": "ascending"
+        },
+        {
+          "label": "不排序",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "key": "funnelAlign",
+      "label": "漏斗对齐",
+      "type": "select",
+      "defaultValue": "center",
+      "options": [
+        {
+          "label": "居中",
+          "value": "center"
+        },
+        {
+          "label": "左对齐",
+          "value": "left"
+        },
+        {
+          "label": "右对齐",
+          "value": "right"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "protocol": 1,
+  "id": "scatter",
+  "name": "散点图",
+  "version": "1.0.0",
+  "description": "用二维坐标与可选气泡大小分析两到三个指标的相关性与分布",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值 2-3 个，分组 0-2 个",
+  "reserveEmptyBottom": true,
+  "mergeable": false,
+  "echartsModules": [
+    "ScatterChart",
+    "LineChart",
+    "TitleComponent",
+    "TooltipComponent",
+    "LegendComponent",
+    "MarkLineComponent",
+    "GridComponent",
+    "DataZoomComponent",
+    "GraphicComponent",
+    "VisualMapComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "symbolSize",
+      "label": "散点大小",
+      "type": "slider",
+      "min": 4,
+      "max": 40,
+      "step": 1,
+      "defaultValue": 10
+    },
+    {
+      "key": "showTrendLine",
+      "label": "显示趋势线",
+      "type": "switch",
+      "defaultValue": false
+    }
+  ]
+}

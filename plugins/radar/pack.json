@@ -1,0 +1,46 @@
+{
+  "protocol": 1,
+  "id": "radar",
+  "name": "雷达图",
+  "version": "1.0.0",
+  "description": "在多维放射轴上对比单个或多个分类在多项指标上的综合表现",
+  "author": "xcy960815",
+  "thumb": "thumb.webp",
+  "pickerVisible": true,
+  "aiFieldHint": "值至少 2 个，分组 0-1 个",
+  "reserveEmptyBottom": false,
+  "mergeable": false,
+  "echartsModules": [
+    "RadarChart",
+    "GraphicComponent",
+    "LegendComponent",
+    "RadarComponent",
+    "TitleComponent",
+    "TooltipComponent"
+  ],
+  "geoMaps": [],
+  "fields": [
+    {
+      "key": "showLabel",
+      "label": "显示说明文字",
+      "type": "switch",
+      "defaultValue": false
+    },
+    {
+      "key": "shape",
+      "label": "网格形状",
+      "type": "select",
+      "defaultValue": "polygon",
+      "options": [
+        {
+          "label": "多边形",
+          "value": "polygon"
+        },
+        {
+          "label": "圆形",
+          "value": "circle"
+        }
+      ]
+    }
+  ]
+}
